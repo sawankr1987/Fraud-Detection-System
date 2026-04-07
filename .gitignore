@@ -1,0 +1,92 @@
+# =========================
+# Python
+# =========================
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+
+# Packaging
+*.egg-info/
+.eggs/
+dist/
+build/
+*.egg
+
+# Virtual environments
+myenv/
+venv/
+.env/
+.venv/
+
+# =========================
+# Data
+# =========================
+data/raw/
+data/processed/
+*.parquet
+*.csv
+
+# (optional) keep sample data
+!data/raw/sample.csv
+
+# =========================
+# Models
+# =========================
+models/
+*.pkl
+*.joblib
+*.json
+
+# =========================
+# MLflow
+# =========================
+mlruns/
+mlartifacts/
+
+# =========================
+# Logs
+# =========================
+*.log
+
+# =========================
+# Jupyter
+# =========================
+.ipynb_checkpoints/
+
+# (optional: keep notebooks if needed)
+# *.ipynb
+
+# =========================
+# IDE / Editors
+# =========================
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# =========================
+# Testing / Coverage
+# =========================
+.coverage
+htmlcov/
+.pytest_cache/
+
+# =========================
+# OS Files
+# =========================
+.DS_Store
+Thumbs.db
+
+# =========================
+# Environment / Secrets
+# =========================
+.env
+.env.*
+*.env
+
+# =========================
+# Misc
+# =========================
+*.yml
+*.yaml
